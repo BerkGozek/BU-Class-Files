@@ -20,8 +20,23 @@
               "icon": "lucide-file",
               "title": "Lec0"
             }
+          },
+          {
+            "id": "beb58400fc93e6bf",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "Exam Study/Untitled.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "Untitled"
+            }
           }
-        ]
+        ],
+        "currentTab": 1
       }
     ],
     "direction": "vertical"
@@ -41,7 +56,9 @@
               "type": "file-explorer",
               "state": {
                 "sortOrder": "alphabetical",
-                "autoReveal": false
+                "autoReveal": false,
+                "showSearch": false,
+                "searchQuery": ""
               },
               "icon": "lucide-folder-closed",
               "title": "Files"
@@ -184,10 +201,12 @@
       "bases:Create new base": false
     }
   },
-  "active": "9ed846bb7fbf0b61",
+  "active": "beb58400fc93e6bf",
   "lastOpenFiles": [
-    "Welcome.md",
     "Notes/Lec0.md",
+    "Exam Study/Untitled.md",
+    "Exam Study",
+    "Welcome.md",
     "Homework",
     "Notes"
   ]
